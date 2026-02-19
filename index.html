@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Segmentation Réseau</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Calculateur de Sous-Réseaux IPv4</h1>
+
+    <label>Adresse réseau IPv4</label>
+    <input type="text" id="network" placeholder="Ex : 192.168.10.0">
+
+    <label>Nombre de sous-réseaux</label>
+    <input type="number" id="subnets" placeholder="Ex : 4" min="1">
+
+    <button onclick="calculateSubnet()">Calculer</button>
+
+
+    <div id="result"></div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
